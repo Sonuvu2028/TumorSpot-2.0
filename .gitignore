@@ -1,0 +1,7 @@
+backend/.venv/ 
+.venv/ 
+venv/ 
+env/ 
+node_modules/ 
+data/ 
+models/ 
